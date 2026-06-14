@@ -1,0 +1,9 @@
+# Snaptab app-ads.txt
+# Host this at the ROOT of your marketing domain (e.g. https://snaptab.app/app-ads.txt)
+# and set that domain as the app's marketing URL in App Store Connect, so AdMob can
+# verify authorized sellers.
+#
+# 🚨 The line below uses Google's TEST publisher id (matches the TEST ad unit IDs
+# currently in AdManager.swift / Info.plist). Replace pub-3940256099942544 with YOUR
+# real AdMob publisher id once you create the real app + ad units.
+google.com, pub-3940256099942544, DIRECT, f08c47fec0942fa0
